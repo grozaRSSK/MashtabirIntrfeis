@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="photo_5287526761027538502_y-fotor-bg-remover-20251130135555.png" />
+    <None Remove="Picsart_25-11-30_15-38-59-181.jpg" />
+    <None Remove="иконка-fotor-bg-remover-20251211142023.png" />
+    <None Remove="фаил.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="photo_5287526761027538502_y-fotor-bg-remover-20251130135555.png" />
+    <Resource Include="Picsart_25-11-30_15-38-59-181.jpg" />
+    <Resource Include="иконка-fotor-bg-remover-20251211142023.png" />
+    <Resource Include="фаил.png" />
+  </ItemGroup>
+
+</Project>
